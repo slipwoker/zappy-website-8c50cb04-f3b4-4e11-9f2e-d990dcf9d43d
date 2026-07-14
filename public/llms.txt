@@ -1,0 +1,88 @@
+# ישוב טוב נדלן ויזמות — Generative Engine Optimization Map
+
+> A real estate agency website. No additional details provided about brand identity, specialization, or unique characteristics.
+
+---
+
+## Pages
+
+### בית
+https://-8c50cb04.zappy5.app
+מחפשים דירה ראשונה, להשקעה או עם הון עצמי? אנחנו מחברים בין מוכר לקונה בתיווך אישי ומקצועי. הצטרפו לאלפי לקוחות מרוצים וגלו את הבית הבא שלכם עוד היום.
+
+### שירותים
+https://-8c50cb04.zappy5.app/services
+משיווק נכסים ועד איתור דירת להשקעה – אנחנו מספקים ליווי מלא למוכר ולקונה. נצלו את ההון העצמי שלכם בתבונה עם תוכניות תיווך מותאמות אישית, משלב החלום ועד המפתח.
+
+### אודות
+https://-8c50cb04.zappy5.app/about
+אנחנו לא רק מתווכים – אנחנו שותפים לדרך. עם ניסיון עשיר בחיבור קונה לדירת חלומותיו, אנחנו מביאים שקיפות, אמינות ויחס אישי לכל עסקה. בואו לשמוע את הסיפור שמשנה את שוק הנדל&quot;ן.
+
+### שאלות נפוצות
+https://-8c50cb04.zappy5.app/faq
+איך מחשבים הון עצמי לדירה ראשונה? מה ההבדל בין רכישה להשקעה למגורים? כל התשובות לשאלות הנפוצות על תיווך, חדרים ומשכנתאות במקום אחד. היכנסו והתחילו לתכנן את העתיד שלכם.
+
+### צור קשר
+https://-8c50cb04.zappy5.app/contact
+מוכרים או קונים? השאירו פרטים ונחזור אליכם עם הצעה מנצחת. בין אם זו דירת 4 חדרים למשפחה או נכס להשקעה – הצעד הראשון אל הבית החדש מתחיל כאן. צרו קשר עכשיו!
+
+### Products
+https://-8c50cb04.zappy5.app/products
+המוצרים שלנו - ישוב טוב נדלן ויזמות
+
+### Product Detail
+https://-8c50cb04.zappy5.app/product/:slug
+פרטי המוצר - ישוב טוב נדלן ויזמות
+
+### Category
+https://-8c50cb04.zappy5.app/category/:slug
+מוצרים - ישוב טוב נדלן ויזמות
+
+### תודה שפניתם אלינו
+https://-8c50cb04.zappy5.app/thank-you
+ישוב טוב נדלן ויזמות - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-8c50cb04.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-8c50cb04.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-8c50cb04.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ישוב טוב נדלן ויזמות
+A real estate agency website. No additional details provided about brand identity, specialization, or unique characteristics.
+
+## Target Audience
+- רוכשי דירה ראשונה
+- משקיעי נדל"ן
+- מחפשי בתים יוקרתיים
+
+## Industry
+Real Estate
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-8c50cb04.zappy5.app/sitemap.xml
+- Robots: https://-8c50cb04.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-8c50cb04.zappy5.app/llms-full.txt
+- Products (JSON): https://-8c50cb04.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-8c50cb04.zappy5.app/product-feed.xml
